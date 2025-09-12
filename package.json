@@ -43,11 +43,11 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "next build",
-    "dev": "next dev --turbopack",
+    "build": "node init && next build",
+    "dev": "node init && next dev --turbopack",
     "lint": "next lint",
     "lint:eslint": "npm run lint",
-    "start": "next start"
+    "start": "node init && next start"
   },
   "version": "0.1.0"
 }

@@ -1,8 +1,6 @@
 # build output
 dist/
 .output/
-.env
-.env.local
 
 # dependencies
 node_modules/
@@ -15,8 +13,6 @@ pnpm-debug.log*
 
 
 # environment variables
-.env.production
-.env.local
 
 # macOS-specific files
 .DS_Store
@@ -27,3 +23,7 @@ pnpm-lock.yaml
 # Local Netlify folder
 .netlify
 .next/
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
